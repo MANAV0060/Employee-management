@@ -1,0 +1,12 @@
+{
+  "name": "employee-management-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Combined Angular + Spring Boot Enterprise Employee Management System",
+  "scripts": {
+    "build:frontend": "cd frontend && npm run build && powershell -NoProfile -Command \"Remove-Item -Recurse -Force '..\\backend\\Employee_Management\\src\\main\\resources\\static\\*' -ErrorAction SilentlyContinue; New-Item -ItemType Directory -Force '..\\backend\\Employee_Management\\src\\main\\resources\\static' | Out-Null; Copy-Item -Recurse -Force 'dist\\user-project\\browser\\*' '..\\backend\\Employee_Management\\src\\main\\resources\\static\\'\"",
+    "start:backend": "cd backend/Employee_Management && mvn spring-boot:run",
+    "start:frontend": "cd frontend && npm start",
+    "start": "npm run build:frontend && npm run start:backend"
+  }
+}

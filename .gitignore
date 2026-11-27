@@ -1,0 +1,28 @@
+# Build & Dependency Artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+backend/**/target/
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Local Runtime Database & Logs
+backend/**/data/
+data/
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# IDE & OS Files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
